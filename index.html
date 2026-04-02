@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mamula's Auto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #111;
+    }
+
+    header {
+      text-align: center;
+      padding: 25px 0;
+      font-size: 34px;
+      font-weight: 600;
+      border-bottom: 1px solid #eee;
+      letter-spacing: 1px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #fafafa;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #666;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+
+    .filters select {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .car-card {
+      border: 1px solid #eee;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: 0.3s ease;
+      background: #fff;
+    }
+
+    .car-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    }
+
+    .car-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .car-info {
+      padding: 18px;
+    }
+
+    .car-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      border: 1px solid #000;
+      text-decoration: none;
+      color: #000;
+      border-radius: 8px;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background: #000;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #eee;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>Mamula's Auto</header>
+
+<section class="hero">
+  <h1>იპოვე შენი ოცნების Mercedes 😎</h1>
+  <p>ყველაზე ძვირი და ყველაზე ღადაობა მანქანები ერთ ადგილზე</p>
+</section>
+
+<div class="filters">
+  <select>
+    <option>მოდელი</option>
+    <option>G-Class</option>
+    <option>S-Class</option>
+    <option>E-Class</option>
+  </select>
+
+  <select>
+    <option>ფასი</option>
+    <option>0 - 50k</option>
+    <option>50k - 200k</option>
+    <option>200k+</option>
+  </select>
+</div>
+
+<div class="container">
+
+  <div class="car-card">
+    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8" alt="">
+    <div class="car-info">
+      <div class="car-title">Mercedes G-Class</div>
+      <div class="price">$999,999 😂</div>
+      <a href="#" class="btn">ყიდვა</a>
+    </div>
+  </div>
+
+  <div class="car-card">
+    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6" alt="">
+    <div class="car-info">
+      <div class="car-title">Mercedes S-Class</div>
+      <div class="price">$123,456 😎</div>
+      <a href="#" class="btn">ყიდვა</a>
+    </div>
+  </div>
+
+  <div class="car-card">
+    <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738" alt="">
+    <div class="car-info">
+      <div class="car-title">Mercedes AMG GT</div>
+      <div class="price">$777,777 🚀</div>
+      <a href="#" class="btn">ყიდვა</a>
+    </div>
+  </div>
+
+  <div class="car-card">
+    <img src="https://images.unsplash.com/photo-1620891549027-942fdc95d3f5" alt="">
+    <div class="car-info">
+      <div class="car-title">Mercedes E-Class</div>
+      <div class="price">$55,000 😅</div>
+      <a href="#" class="btn">ყიდვა</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Mamula's Auto — ყველა უფლება დაცულია 😄
+</footer>
+
+</body>
+</html>
